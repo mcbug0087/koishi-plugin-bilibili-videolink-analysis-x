@@ -1,6 +1,6 @@
 {
-  "name": "koishi-plugin-bilibili-videolink-analysis-m",
-  "description": "[<ruby>Bilibili视频解析<rp>（</rp><rt>点我查看食用方法</rt><rp>）</rp></ruby>](https://www.npmjs.com/package/koishi-plugin-bilibili-videolink-analysis)解析B站链接（支持小程序卡片）支持搜索点播功能！灵感来自bili网页播放器",
+  "name": "koishi-plugin-bilibili-videolink-analysis-x",
+  "description": "[<ruby>Bilibili视频解析<rp>（</rp><rt>点我查看食用方法</rt><rp>）</rp></ruby>](https://www.npmjs.com/package/koishi-plugin-bilibili-videolink-analysis-x)解析B站链接（支持小程序卡片）支持搜索点播功能！灵感来自bili网页播放器",
   "license": "MIT",
   "version": "2.2.5",
   "main": "lib/index.js",
@@ -9,9 +9,9 @@
     "lib",
     "src"
   ],
-  "homepage": "https://github.com/mcbug0087/koishi-plugin-bilibili-videolink-analysis/",
+  "homepage": "https://github.com/mcbug0087/koishi-plugin-bilibili-videolink-analysis-x/",
   "bugs": {
-    "url": "https://github.com/mcbug0087/koishi-plugin-bilibili-videolink-analysis/issues"
+    "url": "https://github.com/mcbug0087/koishi-plugin-bilibili-videolink-analysis-x/issues"
   },
   "scripts": {
     "build": "tsc"
