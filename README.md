@@ -1,4 +1,4 @@
-# bilibili-videolink-analysis-m
+# bilibili-videolink-analysis-x
 https://github.com/koishi-shangxue-plugins/koishi-shangxue-apps/tree/main/plugins/bilibili-videolink-analysis 的修改版
 
 ## 计划
